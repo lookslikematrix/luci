@@ -1,3 +1,9 @@
+# 2.0.11
+
+* Improve voxel calculation by setting `edge_factor` to `1.01` instead of `2.0`.
+
+* Upgrade dependencies.
+
 # 2.0.3
 
 * Upgrade dependencies.
