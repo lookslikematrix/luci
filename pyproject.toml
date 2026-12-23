@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "luanti_cli"
-version = "2.0.10"
+version = "2.0.11"
 requires-python = ">=3.13"
 description = "📦️ LuCI - Luanti Commandline Interface"
 authors = [
@@ -14,23 +14,23 @@ license = "LGPL-3.0-or-later"
 readme = "README.md"
 dependencies = [
     "miney==0.5.8",
-    "numpy==2.4.6",
-    "trimesh[easy]==4.12.2",
-    "click==8.4.1",
+    "numpy==2.5.5",
+    "trimesh[easy]==5.2.5",
+    "click==8.5.1",
 ]
 
 [project.optional-dependencies]
 test = [
-    "assertpy==1.1",
-    "cyclonedx-bom==7.3.0",
-    "pytest==9.0.3",
+    "assertpy==2.36.1",
+    "cyclonedx-bom==9.0.2",
+    "pytest==9.2.0",
     "pytest-cov==7.1.0",
-    "pre-commit==4.6.0",
-    "ruff==0.15.16",
+    "pre-commit==4.7.0",
+    "ruff==0.17.7",
 ]
 
 build = [
-    "uv==0.11.19",
+    "uv==0.13.15",
 ]
 
 [project.scripts]

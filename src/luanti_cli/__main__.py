@@ -17,7 +17,7 @@ def get_object_matrix(filename: str, scale: float):
         raise ValueError("[%s] scale could not be zero." % scale)
     logging.debug("[%s] scale value." % scale)
     voxel_size = 1 / scale
-    voxelized = stl_mesh.voxelized(voxel_size)
+    voxelized = stl_mesh.voxelized(voxel_size, edge_factor=1.01)
     voxel_matrix = voxelized.matrix
 
     click.echo("🌍️ Object shape: %s, %s, %s (x, y, z)." % (voxel_matrix.shape))
